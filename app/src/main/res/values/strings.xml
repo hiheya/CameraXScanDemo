@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">CameraScanDemo</string>
+    <string name="scan_result">结果: %1$s\n耗时: %2$d ms\n码制: %3$s</string>
+    <string name="scanning">扫描中...</string>
+    <string name="permission_note">需要相机权限才能扫码</string>
+    <string name="settings_title">设置</string>
+    <string name="back_desc">返回</string>
+    <string name="retry_request_permission">重新请求权限</string>
+    <string name="permission_denied_permanently_note">需要相机权限才能扫码,请前往设置手动开启</string>
+    <string name="go_to_settings">前往设置</string>
+    <string name="select_decoder_engine">解码引擎</string>
+    <string name="select_decoder_interval">解码间隔</string>
+</resources>

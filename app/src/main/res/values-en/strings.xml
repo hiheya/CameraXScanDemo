@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">CameraScanDemo</string>
+    <string name="scan_result">Result: %1$s\nTime: %2$d ms\nFormat: %3$s</string>
+    <string name="scanning">Scanning...</string>
+    <string name="permission_note">Camera permission is required to scan the QR code</string>
+    <string name="settings_title">Settings</string>
+    <string name="back_desc">Back</string>
+    <string name="retry_request_permission">Request permissions</string>
+    <string name="permission_denied_permanently_note">Camera permission is required to scan the QR code, please go to settings to manually enable it.</string>
+    <string name="go_to_settings">Go to settings</string>
+    <string name="select_decoder_engine">Decoder Engine</string>
+    <string name="select_decoder_interval">Decoder Interval</string>
+</resources>
